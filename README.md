@@ -112,3 +112,4 @@ The system includes built-in checkpoints for debugging. Check your terminal for:
 - `[Python Checkpoint] Backend buffer hit 15 frames`
 - `[Python Checkpoint] Gesture: [label] ([confidence])`
 - `[Browser Checkpoint] WebSocket message received`
+# ISL-Emergency-Sign-Language-Recognition-System-
